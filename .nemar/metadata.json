@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cortical correlates of a translating point-light walker; an event-related potentials study",
+  "description": "EEG dataset of 13 participants passively observing point-light walker (PLW) animations, recorded to study cortical correlates of biological motion perception. Four conditions were presented: coherent and scrambled PLWs, each shown either in place or translating across the screen. Event-related potentials were recorded with a 64-channel system and converted to BIDS from a Zenodo deposit.",
+  "methods_description": "Continuous EEG was recorded with a 64-channel BrainAmp system (Brain Products) using actiCAP active electrodes, saved in BrainVision format. Sampling rate was 1000 Hz for most participants and 250 Hz for two. Participants passively viewed four PLW conditions (coherent in place, coherent translating, scrambled in place, scrambled translating) in a single session.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Inuggi, Alberto": {},
     "Campus, Claudio": {},
@@ -8,6 +13,26 @@
     "Vastano, Roberta": {},
     "Pozzo, Thierry": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "point-light walker"
+    },
+    {
+      "term": "biological motion"
+    },
+    {
+      "term": "action observation"
+    },
+    {
+      "term": "motor resonance"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.20044",
@@ -30,52 +55,22 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cortical correlates of a translating point-light walker; an event-related potentials study",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.67 GB (14 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "EEG recordings from 13 participants passively observing point-light walker (PLW) animations, collected to study cortical correlates of biological motion perception. Four conditions were presented: coherent and scrambled walkers, each either in place or translating across the screen. The data are a BIDS conversion of a Zenodo deposit and accompany a study of motor resonance during PLW observation.",
-  "methods_description": "Continuous EEG was recorded during passive observation of point-light walker animations, using a 64-channel BrainAmp system with actiCAP active electrodes (BrainVision format). Sampling rate was 1000 Hz for most participants and 250 Hz for two. Four stimulus conditions (coherent in place, coherent translating, scrambled in place, scrambled translating) were presented in a single session per participant.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "point-light walker"
-    },
-    {
-      "term": "biological motion"
-    },
-    {
-      "term": "motor resonance"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Motion Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009039"
-    }
-  ],
-  "source_hash": "d77313fc0eabbe357c172ca0a181dcc2522926dc344fdac8193135d49f2a24f9"
+  "source_hash": "66e8cc1039ababc1e4a130c0436b50a8c7ea77ad1973c87df0d842a09a46cf51"
 }
