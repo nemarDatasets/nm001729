@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Inuggi, Alberto": {},
+    "Campus, Claudio": {},
+    "Keuroghlanian, Alejo": {},
+    "Vastano, Roberta": {},
+    "Pozzo, Thierry": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.20044",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2018.00303",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001729",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001729",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Cortical correlates of a translating point-light walker; an event-related potentials study",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.67 GB (14 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 13 participants passively observing point-light walker (PLW) animations, collected to study cortical correlates of biological motion perception. Four conditions were presented: coherent and scrambled walkers, each either in place or translating across the screen. The data are a BIDS conversion of a Zenodo deposit and accompany a study of motor resonance during PLW observation.",
+  "methods_description": "Continuous EEG was recorded during passive observation of point-light walker animations, using a 64-channel BrainAmp system with actiCAP active electrodes (BrainVision format). Sampling rate was 1000 Hz for most participants and 250 Hz for two. Four stimulus conditions (coherent in place, coherent translating, scrambled in place, scrambled translating) were presented in a single session per participant.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "point-light walker"
+    },
+    {
+      "term": "biological motion"
+    },
+    {
+      "term": "motor resonance"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Motion Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009039"
+    }
+  ],
+  "source_hash": "d77313fc0eabbe357c172ca0a181dcc2522926dc344fdac8193135d49f2a24f9"
+}
