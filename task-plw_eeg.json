@@ -1,0 +1,9 @@
+{
+  "TaskName": "Point-light walker ERP",
+  "TaskDescription": "EEG recordings during passive observation of translating point-light walker (PLW) animations. Four stimulus conditions are presented: cwalker (coherent walker), twalker (translated walker, body moving across screen), cscrambled (coherent scrambled), tscrambled (translated scrambled). Trigger codes S 1-S 4 correspond to these conditions; additional trigger codes (S 5-S 11, S 14, S 15) are present but not documented in the upstream record.",
+  "Instructions": "Passive viewing of point-light stimuli.",
+  "InstitutionName": "Fondazione Istituto Italiano di Tecnologia (IIT), Genova, Italy",
+  "PowerLineFrequency": 50,
+  "EEGReference": "n/a",
+  "SoftwareFilters": "n/a"
+}

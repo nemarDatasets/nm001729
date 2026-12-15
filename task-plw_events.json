@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Onset of event in seconds from recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of event in seconds",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stimulus condition. Codes S 1-S 4 are documented in the Zenodo upload description; remaining codes are present in the data files but not described upstream.",
+    "Levels": {
+      "Stimulus/S  1": "cwalker: coherent point-light walker stimulus presented in place",
+      "Stimulus/S  2": "twalker: coherent point-light walker translating across the screen",
+      "Stimulus/S  3": "cscrambled: scrambled point-light stimulus presented in place",
+      "Stimulus/S  4": "tscrambled: scrambled point-light stimulus translating across the screen",
+      "Stimulus/S  5": "Trigger code S 5; not documented in the upstream Zenodo record",
+      "Stimulus/S  6": "Trigger code S 6; not documented in the upstream Zenodo record",
+      "Stimulus/S  7": "Trigger code S 7; not documented in the upstream Zenodo record",
+      "Stimulus/S  8": "Trigger code S 8; not documented in the upstream Zenodo record",
+      "Stimulus/S 10": "Trigger code S 10; not documented in the upstream Zenodo record",
+      "Stimulus/S 11": "Trigger code S 11; not documented in the upstream Zenodo record",
+      "Stimulus/S 14": "Trigger code S 14; not documented in the upstream Zenodo record",
+      "Stimulus/S 15": "Trigger code S 15; not documented in the upstream Zenodo record",
+      "Stimulus/S255": "Trigger code S 255 (BrainVision boundary marker)",
+      "New Segment/": "BrainVision new segment marker",
+      "Comment/actiCAP not connected": "BrainVision hardware comment"
+    }
+  },
+  "value": {
+    "Description": "Numeric trigger code value"
+  }
+}
